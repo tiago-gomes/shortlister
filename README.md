@@ -4,6 +4,8 @@
 and get a ranked shortlist in minutes — with per-skill matching, subscores, and a hiring
 pipeline. Runs **fully local by default**, so candidate data never leaves your machine.
 
+**Website: [shortlister.app](https://shortlister.app/)**
+
 ## Download
 
 **[⬇ Download for Windows (x64)](https://github.com/tiago-gomes/shortlister/releases/latest/download/Shortlister-Setup.exe)**
@@ -42,8 +44,9 @@ A **Claude (Anthropic API)** provider is optional if you prefer cloud-quality sc
 ## Pricing
 
 One-time **€99 lifetime license** — no subscription. A free trial screens up to 20 resumes
-per run so you can evaluate it first.
+per run so you can evaluate it first. Buy a license at **[shortlister.app](https://shortlister.app/)**.
 
 ## Support
 
-Questions or issues? Open an [issue](https://github.com/tiago-gomes/shortlister/issues).
+Questions or issues? Open an [issue](https://github.com/tiago-gomes/shortlister/issues)
+or visit **[shortlister.app](https://shortlister.app/)**.
